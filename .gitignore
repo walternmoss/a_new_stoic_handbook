@@ -1,0 +1,7 @@
+.DS_Store
+tmp_podcast_segments/
+revised_podcast/tmp_podcast_segments/
+podcast_notes/tmp_podcast_segments/
+inputs_for_handbook/
+*.wav
+*.aiff
