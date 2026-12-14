@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>A New Stoic Handbook</title>
+    <link>https://walternmoss.github.io/a_new_stoic_handbook/</link>
+    <language>en-us</language>
+    <description>Six-part audio series and study notes exploring Stoic physics, cognitive discipline, value theory, and daily practice.</description>
+    <itunes:author>Walter N. Moss</itunes:author>
+    <itunes:summary>Six-part audio series and study notes exploring Stoic physics, cognitive discipline, value theory, and daily practice.</itunes:summary>
+    <itunes:explicit>no</itunes:explicit>
+
+    <item>
+      <title>Episode 01: Foundations</title>
+      <itunes:episode>1</itunes:episode>
+      <enclosure url="https://walternmoss.github.io/a_new_stoic_handbook/audio/episode_01_foundations.mp3" type="audio/mpeg" />
+      <guid isPermaLink="true">https://walternmoss.github.io/a_new_stoic_handbook/audio/episode_01_foundations.mp3</guid>
+      <description>Foundations of Stoic philosophy and practice. Study notes: https://walternmoss.github.io/a_new_stoic_handbook/notes/01_foundations.html</description>
+    </item>
+
+    <item>
+      <title>Episode 02: The Field — Living Cosmos, Fate, and Moral Agency</title>
+      <itunes:episode>2</itunes:episode>
+      <enclosure url="https://walternmoss.github.io/a_new_stoic_handbook/audio/episode_02_the_field.mp3" type="audio/mpeg" />
+      <guid isPermaLink="true">https://walternmoss.github.io/a_new_stoic_handbook/audio/episode_02_the_field.mp3</guid>
+      <description>Living cosmos, fate, and moral agency. Study notes: https://walternmoss.github.io/a_new_stoic_handbook/notes/02_the_field.html</description>
+    </item>
+
+    <item>
+      <title>Episode 03: The Fence — Impressions, Assent, and Preconceptions</title>
+      <itunes:episode>3</itunes:episode>
+      <enclosure url="https://walternmoss.github.io/a_new_stoic_handbook/audio/episode_03_the_fence.mp3" type="audio/mpeg" />
+      <guid isPermaLink="true">https://walternmoss.github.io/a_new_stoic_handbook/audio/episode_03_the_fence.mp3</guid>
+      <description>Impressions, assent, and preconceptions. Study notes: https://walternmoss.github.io/a_new_stoic_handbook/notes/03_the_fence.html</description>
+    </item>
+
+    <item>
+      <title>Episode 04: The Fruit — Virtue, Indifferents, and Oikeiōsis</title>
+      <itunes:episode>4</itunes:episode>
+      <enclosure url="https://walternmoss.github.io/a_new_stoic_handbook/audio/episode_04_the_fruit.mp3" type="audio/mpeg" />
+      <guid isPermaLink="true">https://walternmoss.github.io/a_new_stoic_handbook/audio/episode_04_the_fruit.mp3</guid>
+      <description>Virtue, indifferents, and oikeiōsis. Study notes: https://walternmoss.github.io/a_new_stoic_handbook/notes/04_the_fruit.html</description>
+    </item>
+
+    <item>
+      <title>Episode 05: The Gymnasium (Part A) — Morning Preparation and Midday Vigilance</title>
+      <itunes:episode>5</itunes:episode>
+      <enclosure url="https://walternmoss.github.io/a_new_stoic_handbook/audio/episode_05_gymnasium_part_a.mp3" type="audio/mpeg" />
+      <guid isPermaLink="true">https://walternmoss.github.io/a_new_stoic_handbook/audio/episode_05_gymnasium_part_a.mp3</guid>
+      <description>Morning preparation and midday vigilance. Study notes: https://walternmoss.github.io/a_new_stoic_handbook/notes/05_gymnasium_part_a.html</description>
+    </item>
+
+    <item>
+      <title>Episode 06: The Gymnasium (Part B) — Evening Review, Voluntary Discomfort, and Cosmic Perspective</title>
+      <itunes:episode>6</itunes:episode>
+      <enclosure url="https://walternmoss.github.io/a_new_stoic_handbook/audio/episode_06_gymnasium_part_b.mp3" type="audio/mpeg" />
+      <guid isPermaLink="true">https://walternmoss.github.io/a_new_stoic_handbook/audio/episode_06_gymnasium_part_b.mp3</guid>
+      <description>Evening review, voluntary discomfort, and cosmic perspective. Study notes: https://walternmoss.github.io/a_new_stoic_handbook/notes/06_gymnasium_part_b.html</description>
+    </item>
+  </channel>
+</rss>
