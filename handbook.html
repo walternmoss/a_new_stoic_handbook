@@ -76,6 +76,35 @@
       margin: 0 0 1rem;
       color: var(--muted);
     }
+    .cta-row {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin: 1.15rem 0 1.25rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.6rem 1.1rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.94rem;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .btn-secondary {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .meta-box {
+      border-top: 1px solid var(--border);
+      padding-top: 1rem;
+      margin-top: 0.5rem;
+      font-size: 0.94rem;
+    }
     a.inline-link {
       color: var(--accent);
       font-weight: 600;
@@ -96,14 +125,23 @@
     </nav>
 
     <main class="panel">
-      <span class="badge">Text Edition Forthcoming</span>
+      <span class="badge">Edition 1.0 &bull; CC BY-NC 4.0</span>
       <h1>A New Stoic Handbook</h1>
       <p>
-        The full reading edition (rendered directly from the handbook Markdown source) and the formatted downloadable PDF are currently undergoing final editorial refinement.
+        A systematic manual covering Stoic Physics, Logic, Ethics, daily exercises, a 20-maxim pocket <em>Enchiridion</em>, and a unified Greek and Latin lexicon.
       </p>
-      <p>
-        In the meantime, all six modules of the companion audio series and detailed study notes are live on the <a class="inline-link" href="podcast.html">Podcast &amp; Notes &rarr;</a> page.
-      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/walternmoss/a_new_stoic_handbook/releases/latest">Download Free PDF (Letter)</a>
+        <a class="btn btn-secondary" href="podcast.html">Podcast &amp; Study Notes &rarr;</a>
+      </div>
+      <div class="meta-box">
+        <p>
+          <strong>Print-on-Demand (6&Prime; &times; 9&Prime; Digest &amp; eBook):</strong> Planned for Amazon KDP as close to printing/delivery cost as possible under CC BY-NC 4.0.
+        </p>
+        <p style="margin-bottom: 0;">
+          <strong>License:</strong> Creative Commons Attribution&ndash;NonCommercial 4.0 International (<a class="inline-link" href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>).
+        </p>
+      </div>
     </main>
   </div>
 </body>
