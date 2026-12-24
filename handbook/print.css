@@ -1,0 +1,342 @@
+:root {
+  --ink: #1e2022;
+  --muted: #555b61;
+  --rule: #c8c3b8;
+  --accent: #2c4c3b;
+  --forest: #2c4c3b;
+  --parchment: #f6f4ef;
+  --surface: #f6f4ef;
+  --font-serif: "Georgia", "Times New Roman", serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+@page {
+  size: letter;
+  margin: 0.85in 0.8in 0.9in 0.8in;
+  background: transparent;
+  @top-left {
+    content: "A New Stoic Handbook";
+    font-family: var(--font-sans);
+    font-size: 8pt;
+    color: var(--muted);
+  }
+  @bottom-center {
+    content: counter(page);
+    font-family: var(--font-serif);
+    font-size: 9.5pt;
+    color: var(--ink);
+  }
+}
+
+@page cover {
+  margin: 0;
+  background: var(--parchment);
+  @top-left { content: none; }
+  @top-right { content: none; }
+  @bottom-center { content: none; }
+}
+
+@page frontmatter {
+  margin: 0.85in 0.8in 0.9in 0.8in;
+  background: transparent;
+  @top-left { content: none; }
+  @top-right { content: none; }
+  @bottom-center { content: none; }
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-serif);
+  font-size: 10.2pt;
+  line-height: 1.52;
+  color: var(--ink);
+  background: transparent;
+  orphans: 3;
+  widows: 3;
+}
+
+#title-block-header,
+.book-body > h1.title {
+  display: none;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-sans);
+  color: var(--ink);
+  line-height: 1.25;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+h1, h2 {
+  color: var(--forest);
+}
+
+h1 {
+  font-size: 1.65rem;
+  margin: 1.5rem 0 0.7rem;
+}
+
+h2 {
+  font-size: 1.2rem;
+  margin: 1.3rem 0 0.45rem;
+  border-bottom: 0.5pt solid var(--rule);
+  padding-bottom: 0.2rem;
+}
+
+p {
+  margin: 0 0 0.65rem;
+  text-align: justify;
+  hyphens: auto;
+}
+
+/* Front cover */
+.front-cover {
+  page: cover;
+  background: var(--parchment);
+  color: var(--forest);
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 2.35in 0.75in 0.75in;
+  box-sizing: border-box;
+  text-align: center;
+  break-after: page;
+  page-break-after: always;
+}
+
+.front-cover h1,
+.cover-title {
+  font-family: var(--font-serif);
+  font-size: 3.35rem;
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  max-width: 12ch;
+  color: var(--forest);
+  margin: 0;
+}
+
+.front-cover .rule,
+.cover-rule {
+  width: 3.5rem;
+  height: 0;
+  border: none;
+  border-top: 1.5px solid var(--forest);
+  background: transparent;
+  margin: 1.25rem auto 1.15rem;
+}
+
+.front-cover .author,
+.cover-author {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  letter-spacing: 0.03em;
+  color: var(--ink);
+  text-align: center;
+}
+
+/* Hide any stray barcode/placeholder box on the front cover */
+.front-cover .cover-barcode,
+.front-cover .cover-footer,
+.front-cover [class*="barcode"],
+.front-cover [class*="qr"] {
+  display: none;
+}
+
+/* Title page */
+.title-page {
+  page: frontmatter;
+  min-height: 78vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  break-after: page;
+  page-break-after: always;
+}
+
+.title-page h1 {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  margin: 0 0 0.75rem;
+}
+
+.title-page .author {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  margin-bottom: 2.2rem;
+  text-align: center;
+}
+
+.title-page .url-link {
+  hyphens: none;
+  white-space: nowrap;
+}
+
+.title-page .date,
+.title-page .license,
+.title-page .url {
+  font-family: var(--font-serif);
+  font-size: 0.95rem;
+  color: var(--muted);
+  text-align: center;
+  max-width: 34rem;
+  margin: 0 auto 0.85rem;
+  word-break: break-word;
+}
+
+/* Table of contents */
+#TOC {
+  page: frontmatter;
+  font-family: var(--font-serif);
+  font-size: 10.2pt;
+  line-height: 1.5;
+  break-after: page;
+  page-break-after: always;
+}
+
+#TOC > h2 {
+  font-family: var(--font-sans);
+  font-size: 1.35rem;
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+#TOC ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+#TOC ul ul {
+  padding-left: 1.25rem;
+}
+
+#TOC li {
+  margin: 0.35rem 0;
+}
+
+#TOC a {
+  font-family: var(--font-serif);
+  font-size: 10.2pt;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+#TOC a::after {
+  content: "  " target-counter(attr(href), page);
+  float: right;
+  font-family: var(--font-serif);
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+
+/* Start body numbering at 1 on the Prologue */
+.book-body [id^="prologue"] {
+  break-before: page;
+  page-break-before: always;
+}
+
+.book-body > h2 {
+  break-before: page;
+  page-break-before: always;
+}
+
+.book-body > h2:first-of-type {
+  break-before: auto;
+  page-break-before: auto;
+}
+
+/* Back cover */
+.back-cover {
+  page: cover;
+  background: transparent;
+  width: 100%;
+  min-height: 100vh;
+  padding: 1.2in 0.85in;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+  break-before: page;
+  page-break-before: always;
+}
+
+.back-cover .blurb {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  background: transparent;
+}
+
+.back-cover .bio {
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  color: var(--muted);
+  text-align: left;
+  background: transparent;
+}
+
+/* Figures */
+figure {
+  margin: 1rem 0 1.2rem;
+  text-align: center;
+  break-inside: avoid;
+}
+
+figure img {
+  max-width: 100%;
+  height: auto;
+}
+
+figcaption {
+  margin-top: 0.35rem;
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.9rem 0 1.2rem;
+  font-size: 0.88rem;
+  line-height: 1.35;
+}
+
+thead {
+  display: table-header-group;
+}
+
+tr {
+  break-inside: avoid;
+}
+
+th, td {
+  border-bottom: 0.5pt solid var(--rule);
+  padding: 0.35rem 0.45rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  background: transparent;
+  border-top: 0.75pt solid var(--ink);
+  border-bottom: 0.75pt solid var(--ink);
+}
+
+.lexicon-note {
+  font-size: 0.82rem;
+  line-height: 1.35;
+  color: var(--muted);
+  margin-top: 0.45rem;
+}
