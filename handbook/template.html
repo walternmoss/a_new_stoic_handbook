@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>$title$</title>
+</head>
+<body>
+  <section class="front-cover">
+    <h1>A New Stoic Handbook</h1>
+    <div class="rule"></div>
+    <p class="author">Walter N. Moss</p>
+  </section>
+
+  <section class="title-page">
+    <h1>A New Stoic Handbook</h1>
+    <p class="author">Walter N. Moss</p>
+    <p class="date">December 2026</p>
+    <p class="license">
+      Licensed under Creative Commons Attribution-NonCommercial 4.0
+      International (CC BY-NC 4.0).
+    </p>
+    <p class="url">
+      Free PDF &amp; web edition:<br>
+      <span class="url-link">https://walternmoss.github.io/a_new_stoic_handbook/</span>
+    </p>
+  </section>
+
+$if(toc)$
+  <nav id="TOC" role="doc-toc">
+    <h2>Contents</h2>
+$table-of-contents$
+  </nav>
+$endif$
+
+  <main class="book-body">
+$body$
+  </main>
+
+  <section class="back-cover">
+    <p class="blurb">
+      Philosophy is not a collection of clever arguments or an ornament for
+      conversation; it is a system for living well. Drawing on classical Stoic physics,
+      logic, and ethics, <em>A New Stoic Handbook</em> organizes the core
+      doctrines of Stoicism into a concise manual for daily training.
+    </p>
+  </section>
+</body>
+</html>

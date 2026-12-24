@@ -1,7 +1,17 @@
-.DS_Store
-tmp_podcast_segments/
-revised_podcast/tmp_podcast_segments/
-podcast_notes/tmp_podcast_segments/
+# Build & print-only artifacts (keep A_New_Stoic_Handbook.pdf tracked for free download)
+handbook/proof.html
+handbook/proof.pdf
+handbook/kdp_6x9.pdf
+handbook/A_New_Stoic_Handbook_6x9.pdf
+
+# Scratch audio segments, archives, and raw inputs
+archived/
+handbook/archive/
 inputs_for_handbook/
-*.wav
-*.aiff
+build_podcast/tmp_podcast_segments/
+build_podcast/*.mp3
+
+# macOS & Python
+.DS_Store
+__pycache__/
+*.py[cod]
